@@ -1,0 +1,57 @@
+{
+  "name": "AI Cutroom",
+  "description": "A journal about making videos with AI. Compare tools, plan a production budget and take a closer look at how digital presenters work.",
+  "url": "https://hysune.github.io/ai-cutroom",
+  "featured": "best-ai-avatar-video-generators",
+  "picks": [
+    "ai-avatar-video-pricing",
+    "heygen-review",
+    "ai-avatar-lip-sync-benchmark"
+  ],
+  "catalog": {
+    "best-ai-avatar-video-generators": {
+      "topic": "Guides",
+      "cover": "avatar-scan.webp"
+    },
+    "best-heygen-alternatives": {
+      "topic": "Comparisons",
+      "cover": "casting.webp"
+    },
+    "best-ai-video-generators-for-ecommerce": {
+      "topic": "Guides",
+      "cover": "product-studio.webp"
+    },
+    "how-ai-avatar-video-generators-work": {
+      "topic": "Research",
+      "cover": "speech-model.webp"
+    },
+    "heygen-vs-synthesia": {
+      "topic": "Comparisons",
+      "cover": "dialogue.webp"
+    },
+    "best-ai-avatar-generators-for-video-localization": {
+      "topic": "Guides",
+      "cover": "languages.webp"
+    },
+    "best-ai-avatar-generators-for-business-and-marketing": {
+      "topic": "Guides",
+      "cover": "on-set.webp"
+    },
+    "ai-avatar-video-pricing": {
+      "topic": "Research",
+      "cover": "production-budget.webp"
+    },
+    "heygen-review": {
+      "topic": "Reviews",
+      "cover": "mic-studio.webp"
+    },
+    "ai-avatar-lip-sync-benchmark": {
+      "topic": "Research",
+      "cover": "lip-wave.webp"
+    }
+  },
+  "googleVerification": "OxIeyRZWS5fXOttpAOGbRJqfgF4RDlPXt63tuiiGVXg",
+  "bingVerification": "2A989F119542C3FFC54B47204D6E5747",
+  "indexNow": "d1fd6f20caa897c730a8cd6c3993f183",
+  "launch": "2026-12-30"
+}
