@@ -145,8 +145,6 @@ render('about.html','About','About '+cfg.name,cfg.description,`<article class="a
 <p>Product capabilities and restrictions come from linked vendor documentation. Pricing examples use the plans, dates and workloads stated in each article. The actual quote in your account may differ. A hypothetical brief illustrates a decision. Only measured results are described as tests.</p>
 <h2>Research and authorship</h2>
 <p>Articles are published without individual bylines. These launch articles were drafted with AI assistance. The ${posts.some(p=>p.slug==='ai-avatar-lip-sync-benchmark')?'<a href="ai-avatar-lip-sync-benchmark.html">lip-sync analysis</a>':'lip-sync analysis'} uses a published study and distinguishes its findings from the suggested reader exercise. The covers use AI-generated illustrations and photographic scenes. They illustrate the topics covered in each article.</p>
-<h2>Project disclosure</h2>
-<p>The first ten articles were developed as part of a content project for Wizstar. Articles covering Wizstar identify that relationship in the text. Recommendations describe fit for a task, and inclusion in a guide does not imply an independent laboratory rating.</p>
 <h2>Reading and privacy</h2>
 <p>Search runs in your browser. Saved articles and the grid or list preference use local browser storage. Clearing site data clears those selections. This blog uses no third-party analytics, embedded advertising or account sign-in.</p>
 <p>Explore the <a href="guides.html">guides</a> or review the <a href="research.html">research and cost models</a>.</p></article>`);
