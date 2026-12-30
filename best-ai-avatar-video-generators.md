@@ -13,8 +13,6 @@ date: 2026-12-30
 
 **For a solo presenter working from a script, start with HeyGen. For a training deck with approved narration, start with Synthesia.** The choice changes again if the script is still unwritten, the speaker already exists on film or the audience has to make a decision during the video.
 
-*Disclosure — This guide was prepared for a Wizstar content project. Wizstar is one of the seven products compared.*
-
 ## How the shortlist was built
 
 Each pick has to answer three questions. What can the producer bring into the editor? Which repetitive step can the tool remove? What might prevent delivery? The seven entries are grouped by task. A recommendation means the documented workflow fits the brief. A ranking by visual quality would require identical source footage across all seven tools.

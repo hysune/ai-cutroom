@@ -13,7 +13,7 @@ date: 2026-12-30
 
 **For twelve approved one-minute clips with three full retakes, the plan cost per delivered clip is $1.58 on Synthesia Starter and $2.42 on HeyGen Creator, AI Studios Personal or Elai Creator.** Colossyan Professional works out to $4.92 per clip when its annual fee is spread across twelve equally busy months. The three $29 plans leave very different room for another revision.
 
-*Disclosure — This analysis was prepared for a Wizstar content project. The [Wizstar pricing page](https://wizstar.com/pricing?category=subscription&cycle=monthly) did not establish a comparable per-minute rate for this exact avatar workflow, so the calculation excludes it.*
+The [Wizstar pricing page](https://wizstar.com/pricing?category=subscription&cycle=monthly) did not establish a comparable per-minute rate for this exact avatar workflow, so the calculation excludes it.
 
 ## The production budget
 

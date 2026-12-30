@@ -13,7 +13,7 @@ date: 2026-12-30
 
 **Creatify is the best starting point here for turning a product URL into an ad draft. Wizstar suits a catalog with approved scripts and one recurring presenter. HeyGen is the pick for a single demonstration that needs careful voice direction and scene editing.** If the shopper’s question is whether a specific object actually fits, save room for footage of the real product.
 
-*Disclosure — This article was prepared as part of a content project for Wizstar. It compares documented production workflows. The store and product example are fictional, and no sales performance is implied.*
+This guide compares documented production workflows. The store and product example are fictional, and no sales performance is implied.
 
 ## The brief — will my tablet fit?
 

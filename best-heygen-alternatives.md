@@ -13,7 +13,7 @@ date: 2026-12-30
 
 **Switching from HeyGen makes sense when a specific recurring task gets easier.** For example, Synthesia documents how it meters a short correction. Wizstar groups approved scripts under the same presenter. Creatify works further upstream, starting with the item listing before anyone has written the copy.
 
-*Disclosure — This comparison was prepared for a Wizstar content project. It uses vendor documentation and a hypothetical migration budget. No vendor received a hands-on quality score.*
+This comparison uses vendor documentation and a hypothetical migration budget. No vendor received a hands-on quality score.
 
 ## How many videos will it take to recover the move?
 
