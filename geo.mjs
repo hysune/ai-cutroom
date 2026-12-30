@@ -24,7 +24,13 @@ export function discovery({cfg,site,posts,topics,dir,root,output,pages,postUrl,t
  const home=site+'/', base=new URL(home).pathname, state={}, dates={};
  const prev=process.env.PREVIOUS_STATE||path.join(output,'publication.json');
  const old=fs.existsSync(prev)?JSON.parse(fs.readFileSync(prev,'utf8')):{};
- const today=process.env.RELEASE_DATE||new Date().toISOString().slice(0,10);
+ const now=new Date().toISOString().replace(/\.\d{3}Z$/,'Z');
+ const today=process.env.RELEASE_DATE||now.slice(0,10);
+ function timestamp(day,known){
+  const value=known||(day===today?now:day+'T00:00:00Z');
+  if(!/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(Z|[+-]\d{2}:\d{2})$/.test(value)||value.slice(0,10)!==day||!Number.isFinite(Date.parse(value)))throw Error('Check ISO timestamp '+value);
+  return value;
+ }
  const url=f=>home+(f==='index.html'?'':f);
  function record(f,content,initial,explicit){
   const digest=hash(JSON.stringify(content)), prior=old[f];
@@ -39,6 +45,14 @@ export function discovery({cfg,site,posts,topics,dir,root,output,pages,postUrl,t
   const data=charts.map(f=>fs.readFileSync(path.join(root,f),'utf8'));
   p.chartText=data.map(svg=>[...svg.split('<g class="compact"')[0].matchAll(/<text\b[^>]*>([\s\S]*?)<\/text>/g)].map(m=>text(m[1])).join(' · ')).filter(Boolean);
   p.modified=record(postUrl(p),[p.title,p.description,p.date,p.topic,p.category,p.cover,hash(cover),p.body,data.map(hash),p.updated,p.author],p.date,p.updated);
+  const file=postUrl(p),prior=old[file],entry=state[file];
+  const unchanged=prior?.digest===entry.digest;
+  const initial=cfg.catalog[p.slug]&&p.date===cfg.launch?cfg.launchTime:undefined;
+  p.publishedAt=entry.publishedAt=timestamp(p.date,p.publishedAt||prior?.publishedAt||initial);
+  const sameDayStart=p.modified===p.date&&(!prior||unchanged)?p.publishedAt:undefined;
+  p.modifiedAt=entry.modifiedAt=timestamp(p.modified,p.modifiedAt||(unchanged&&prior.modifiedAt)||sameDayStart);
+  if(Date.parse(p.modifiedAt)<Date.parse(p.publishedAt))throw Error('Article modified before publication: '+file);
+
  }
  const publisher={'@type':'Organization','@id':home+'#publisher',name:cfg.name,url:home,logo:{'@type':'ImageObject','@id':home+'#logo',url:home+'mark.svg',width:48,height:48}};
  const website={'@type':'WebSite','@id':home+'#website',name:cfg.name,url:home,inLanguage:'en',publisher:ref(publisher['@id'])};
@@ -64,7 +78,7 @@ export function discovery({cfg,site,posts,topics,dir,root,output,pages,postUrl,t
    graph.push(blog);
    const image={'@type':'ImageObject','@id':link+'#image',url:home+'covers/'+p.cover,width:p.size[0],height:p.size[1]};
    const citation=[...new Set([...p.html.matchAll(/<a\b[^>]*\bhref="(https?:\/\/[^"]+)"/gi)].map(m=>m[1].replaceAll('&amp;','&')))];
-   const article={'@type':'BlogPosting','@id':link+'#article',url:link,headline:title,description:desc,mainEntityOfPage:ref(page['@id']),isPartOf:ref(blog['@id']),publisher:ref(publisher['@id']),author:author(p),image,datePublished:p.date,dateModified:p.modified,articleSection:p.topic,inLanguage:'en',citation:citation.map(url=>({'@type':'CreativeWork',url}))};
+   const article={'@type':'BlogPosting','@id':link+'#article',url:link,headline:title,description:desc,mainEntityOfPage:ref(page['@id']),isPartOf:ref(blog['@id']),publisher:ref(publisher['@id']),author:author(p),image,datePublished:p.publishedAt,dateModified:p.modifiedAt,articleSection:p.topic,inLanguage:'en',citation:citation.map(url=>({'@type':'CreativeWork',url}))};
    page.mainEntity=ref(article['@id']); page.breadcrumb=crumb(link,[[p.topic,home+topicLink(p.topic)],[title,link]]);
    const items=p.toc.filter(s=>/^\d+\.\s/.test(s.text));
    if(items.length>1)article.mainEntity=list(link+'#list',items.map(s=>[s.text.replace(/^\d+\.\s/,''),link+'#'+s.id]));

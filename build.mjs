@@ -172,7 +172,7 @@ pages.set('404.html',`<!doctype html><html lang="en"><meta charset="utf-8"><meta
 if(site){
  const urls=[...pages.keys()].filter(f=>f.endsWith('.html')&&!['404.html','saved.html'].includes(f));
  pages.set('sitemap.xml',`<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${urls.map(file=>'<url><loc>'+site+'/'+(file==='index.html'?'':file)+'</loc><lastmod>'+dates[file]+'</lastmod></url>').join('\n')}</urlset>`);
- pages.set('feed.xml',`<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>${esc(cfg.name)}</title><link>${site}/</link><description>${esc(cfg.description)}</description>${posts.map(p=>`<item><title>${esc(p.title)}</title><link>${site}/${postUrl(p)}</link><guid>${site}/${postUrl(p)}</guid><pubDate>${new Date(p.date+'T00:00:00Z').toUTCString()}</pubDate><description>${esc(p.description)}</description></item>`).join('')}</channel></rss>`)
+ pages.set('feed.xml',`<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>${esc(cfg.name)}</title><link>${site}/</link><description>${esc(cfg.description)}</description>${posts.map(p=>`<item><title>${esc(p.title)}</title><link>${site}/${postUrl(p)}</link><guid>${site}/${postUrl(p)}</guid><pubDate>${new Date(p.publishedAt).toUTCString()}</pubDate><description>${esc(p.description)}</description></item>`).join('')}</channel></rss>`)
 }
 finish();
 const media=new Set();

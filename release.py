@@ -42,7 +42,7 @@ def fetch(url,agent='AI-Cutroom-Release/1.0',body=None,expected=None,optional=Fa
 
 def prepare():
     # GitHub web uploads have flat paths. Reconstruct the source tree using an allowlist.
-    if local:return
+    if not (repo/'build.mjs').is_file():return
     work=repo/'frame-index'
     for d in ('vendor','static/covers'):(work/d).mkdir(exist_ok=True,parents=True)
     (repo/'assets/charts').mkdir(exist_ok=True,parents=True)
@@ -59,7 +59,7 @@ def build():
     statefile.write_text(json.dumps(old))
     subprocess.run(['node','frame-index/build.mjs'],check=True,env={**os.environ,'BUILD_DIR':'dist-pages','PREVIOUS_STATE':str(statefile)})
     state=json.loads((out/'publication.json').read_text())
-    changes=sorted(k for k in set(old)|set(state) if old.get(k)!=state.get(k))
+    changes=sorted(k for k in set(old)|set(state) if old.get(k,{}).get('digest')!=state.get(k,{}).get('digest'))
     queue.write_text(json.dumps(changes))
     log(f'{len(changes)} changed, added or removed pages')
     validate()
@@ -119,7 +119,9 @@ def validate():
         elif 'CollectionPage' in types:assert types['CollectionPage']['breadcrumb']['@type']=='BreadcrumbList'
         else:
             a=types['BlogPosting'];articles.append(link)
-            assert a['url']==link and a['dateModified']==dict(locs)[link] and a['datePublished']<=a['dateModified']
+            assert a['url']==link and a['dateModified'][:10]==dict(locs)[link]
+            pub,mod=[datetime.fromisoformat(a[x].replace('Z','+00:00')) for x in ('datePublished','dateModified')]
+            assert pub.tzinfo and mod.tzinfo and pub<=mod
             assert a['headline']==html.unescape(re.search('<h1>(.*?)</h1>',src)[1])
             assert a['image']['width']>0 and a['image']['height']>0 and a['image']['url'] in [urljoin(link,x) for x in doc.refs]
             assert types['WebPage']['breadcrumb']['@type']=='BreadcrumbList' and a['publisher']['@id']==home+'#publisher'
