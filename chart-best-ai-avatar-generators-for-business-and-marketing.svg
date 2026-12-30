@@ -1,0 +1,58 @@
+<svg id="full" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 815" width="900" height="815" role="img" aria-labelledby="title desc">
+<title id="title">Where will the video run?</title>
+<desc id="desc">A campaign checklist covers internal training, an owned website and paid promotion, with a different approval check for each</desc>
+<style>
+.compact{display:none}
+@media (max-width:640px){svg:not(:target) .wide{display:none}svg:not(:target) .compact{display:inline}}
+</style>
+<g class="wide">
+<rect x="0" y="0" width="900" height="815" fill="#FBFAF6" rx="0"/>
+<rect x="0" y="0" width="900" height="8" fill="#006E65" rx="0"/>
+<text x="42" y="55" fill="#006E65" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" letter-spacing="1.4">CAMPAIGN APPROVALS</text>
+<text x="858" y="55" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="end" letter-spacing="1.4">FIG. 04</text>
+<text x="40" y="119" fill="#142F3D" font-family="Georgia, Times New Roman, serif" font-size="45" font-weight="700" text-anchor="start" letter-spacing="-0.7">Where will the video run?</text>
+<text x="42" y="165" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="400" text-anchor="start" letter-spacing="0">Check the intended placement before you choose a presenter.</text>
+<path d="M42 194 L858 194" fill="none" stroke="#C9D5D2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M77 257 L77 635" fill="none" stroke="#006E65" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="77" cy="257" r="21" fill="#006E65"/>
+<text x="77" y="265" fill="#FBFAF6" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="131" y="264" fill="#006E65" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" letter-spacing="1.4">INTERNAL TRAINING</text>
+<text x="130" y="314" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="35" font-weight="700" text-anchor="start" letter-spacing="0">Check learner access</text>
+<text x="130" y="358" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="400" text-anchor="start" letter-spacing="0">Try the course in the actual learning system.</text>
+<path d="M130 397 L854 397" fill="none" stroke="#C9D5D2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="77" cy="440" r="21" fill="#006E65"/>
+<text x="77" y="448" fill="#FBFAF6" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<text x="131" y="447" fill="#006E65" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" letter-spacing="1.4">COMPANY WEBSITE</text>
+<text x="130" y="497" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="35" font-weight="700" text-anchor="start" letter-spacing="0">Check the product claim</text>
+<text x="130" y="541" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="400" text-anchor="start" letter-spacing="0">Match the visible plan and the spoken offer.</text>
+<path d="M130 580 L854 580" fill="none" stroke="#C9D5D2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="77" cy="623" r="21" fill="#B74828"/>
+<text x="77" y="631" fill="#FBFAF6" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<text x="131" y="630" fill="#B74828" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" letter-spacing="1.4">PAID DISTRIBUTION</text>
+<text x="130" y="680" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="35" font-weight="700" text-anchor="start" letter-spacing="0">Check advertising rights</text>
+<text x="130" y="724" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="400" text-anchor="start" letter-spacing="0">Clear the presenter, voice and footage for ads.</text>
+<path d="M42 748 L858 748" fill="none" stroke="#C9D5D2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="43" y="788" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="start" letter-spacing="0">Illustrative approval flow. Check the asset and plan terms for each use.</text>
+</g>
+<g class="compact" display="none">
+<rect x="0" y="0" width="900" height="815" fill="#FBFAF6" rx="0"/>
+<rect x="0" y="0" width="900" height="10" fill="#006E65" rx="0"/>
+<text x="38" y="77" fill="#142F3D" font-family="Georgia, Times New Roman, serif" font-size="51" font-weight="700" text-anchor="start" letter-spacing="-1">Check each placement</text>
+<text x="40" y="139" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="37" font-weight="400" text-anchor="start" letter-spacing="0">Before approving a campaign video</text>
+<path d="M40 174 L860 174" fill="none" stroke="#C9D5D2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="79" cy="253" r="34" fill="#006E65"/>
+<text x="79" y="266" fill="#FBFAF6" font-family="Arial, Helvetica, sans-serif" font-size="37" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="144" y="266" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="45" font-weight="700" text-anchor="start" letter-spacing="0">Internal training</text>
+<text x="144" y="332" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="400" text-anchor="start" letter-spacing="0">Test access in the learning system.</text>
+<path d="M42 384 L850 384" fill="none" stroke="#C9D5D2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="79" cy="445" r="34" fill="#006E65"/>
+<text x="79" y="458" fill="#FBFAF6" font-family="Arial, Helvetica, sans-serif" font-size="37" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<text x="144" y="458" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="45" font-weight="700" text-anchor="start" letter-spacing="0">Company website</text>
+<text x="144" y="524" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="400" text-anchor="start" letter-spacing="0">Match the offer to the plan shown.</text>
+<path d="M42 576 L850 576" fill="none" stroke="#C9D5D2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="79" cy="637" r="34" fill="#B74828"/>
+<text x="79" y="650" fill="#FBFAF6" font-family="Arial, Helvetica, sans-serif" font-size="37" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<text x="144" y="650" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="45" font-weight="700" text-anchor="start" letter-spacing="0">Paid promotion</text>
+<text x="144" y="716" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="400" text-anchor="start" letter-spacing="0">Clear rights to the face and footage.</text>
+</g>
+</svg>

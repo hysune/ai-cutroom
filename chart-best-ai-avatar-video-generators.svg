@@ -1,0 +1,114 @@
+<svg id="full" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 860" width="900" height="860" role="img" aria-labelledby="title desc">
+<title id="title">What are you starting with?</title>
+<desc id="desc">Seven starting materials paired with the first workflow and tool to try</desc>
+<style>
+.compact{display:none}
+@media (max-width:640px){svg:not(:target) .wide{display:none}svg:not(:target) .compact{display:inline}}
+</style>
+<g class="wide">
+<rect x="0" y="0" width="900" height="860" fill="#FBFAF6" rx="0"/>
+<rect x="0" y="0" width="900" height="8" fill="#006E65" rx="0"/>
+<text x="42" y="55" fill="#006E65" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" letter-spacing="1.4">TOOL SELECTION</text>
+<text x="858" y="55" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="end" letter-spacing="1.4">FIG. 01</text>
+<text x="40" y="119" fill="#142F3D" font-family="Georgia, Times New Roman, serif" font-size="45" font-weight="700" text-anchor="start" letter-spacing="-0.7">What are you starting with?</text>
+<text x="42" y="165" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="400" text-anchor="start" letter-spacing="0">Seven production tasks and a first tool to try for each.</text>
+<path d="M42 194 L858 194" fill="none" stroke="#C9D5D2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="45" y="246" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" letter-spacing="1.4">SOURCE MATERIAL</text>
+<text x="465" y="246" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" letter-spacing="1.4">TOOL</text>
+<text x="850" y="246" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="end" letter-spacing="1.4">FIRST TASK</text>
+<rect x="32" y="262" width="836" height="63" fill="#EEF2ED" rx="0"/>
+<text x="47" y="301" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="400" text-anchor="start" letter-spacing="0">One script</text>
+<path d="M347 291 L420 291" fill="none" stroke="#17937F" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M420 291 L408.98568355682556 297.9054205729715" fill="none" stroke="#17937F" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M420 291 L408.98568355682556 284.0945794270285" fill="none" stroke="#17937F" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="465" y="301" fill="#006E65" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" text-anchor="start" letter-spacing="0">HeyGen</text>
+<text x="850" y="301" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="400" text-anchor="end" letter-spacing="0">Direct delivery</text>
+<text x="47" y="373" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="400" text-anchor="start" letter-spacing="0">Slides + notes</text>
+<path d="M347 363 L420 363" fill="none" stroke="#17937F" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M420 363 L408.98568355682556 369.9054205729715" fill="none" stroke="#17937F" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M420 363 L408.98568355682556 356.0945794270285" fill="none" stroke="#17937F" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="465" y="373" fill="#006E65" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" text-anchor="start" letter-spacing="0">Synthesia</text>
+<text x="850" y="373" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="400" text-anchor="end" letter-spacing="0">Import narration</text>
+<rect x="32" y="406" width="836" height="63" fill="#EEF2ED" rx="0"/>
+<text x="47" y="445" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="400" text-anchor="start" letter-spacing="0">Decision tree</text>
+<path d="M347 435 L420 435" fill="none" stroke="#17937F" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M420 435 L408.98568355682556 441.9054205729715" fill="none" stroke="#17937F" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M420 435 L408.98568355682556 428.0945794270285" fill="none" stroke="#17937F" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="465" y="445" fill="#006E65" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" text-anchor="start" letter-spacing="0">Colossyan</text>
+<text x="850" y="445" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="400" text-anchor="end" letter-spacing="0">Build branches</text>
+<text x="47" y="517" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="400" text-anchor="start" letter-spacing="0">Store listing</text>
+<path d="M347 507 L420 507" fill="none" stroke="#17937F" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M420 507 L408.98568355682556 513.9054205729715" fill="none" stroke="#17937F" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M420 507 L408.98568355682556 500.0945794270285" fill="none" stroke="#17937F" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="465" y="517" fill="#006E65" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" text-anchor="start" letter-spacing="0">Creatify</text>
+<text x="850" y="517" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="400" text-anchor="end" letter-spacing="0">Draft an ad</text>
+<rect x="32" y="550" width="836" height="63" fill="#EEF2ED" rx="0"/>
+<text x="47" y="589" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="400" text-anchor="start" letter-spacing="0">Batch of scripts</text>
+<path d="M347 579 L420 579" fill="none" stroke="#17937F" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M420 579 L408.98568355682556 585.9054205729715" fill="none" stroke="#17937F" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M420 579 L408.98568355682556 572.0945794270285" fill="none" stroke="#17937F" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="465" y="589" fill="#006E65" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" text-anchor="start" letter-spacing="0">Wizstar</text>
+<text x="850" y="589" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="400" text-anchor="end" letter-spacing="0">Reuse a host</text>
+<text x="47" y="661" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="400" text-anchor="start" letter-spacing="0">Portrait + voice</text>
+<path d="M347 651 L420 651" fill="none" stroke="#17937F" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M420 651 L408.98568355682556 657.9054205729715" fill="none" stroke="#17937F" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M420 651 L408.98568355682556 644.0945794270285" fill="none" stroke="#17937F" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="465" y="661" fill="#006E65" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" text-anchor="start" letter-spacing="0">D-ID</text>
+<text x="850" y="661" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="400" text-anchor="end" letter-spacing="0">Animate a face</text>
+<rect x="32" y="694" width="836" height="63" fill="#EEF2ED" rx="0"/>
+<text x="47" y="733" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="400" text-anchor="start" letter-spacing="0">Export queue</text>
+<path d="M347 723 L420 723" fill="none" stroke="#17937F" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M420 723 L408.98568355682556 729.9054205729715" fill="none" stroke="#17937F" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M420 723 L408.98568355682556 716.0945794270285" fill="none" stroke="#17937F" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="465" y="733" fill="#006E65" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" text-anchor="start" letter-spacing="0">AI Studios</text>
+<text x="850" y="733" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="400" text-anchor="end" letter-spacing="0">Budget minutes</text>
+<path d="M42 793 L858 793" fill="none" stroke="#C9D5D2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="43" y="833" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="start" letter-spacing="0">Based on product documentation linked in the guide.</text>
+</g>
+<g class="compact" display="none">
+<rect x="0" y="0" width="900" height="860" fill="#FBFAF6" rx="0"/>
+<rect x="0" y="0" width="900" height="10" fill="#006E65" rx="0"/>
+<text x="38" y="77" fill="#142F3D" font-family="Georgia, Times New Roman, serif" font-size="51" font-weight="700" text-anchor="start" letter-spacing="-1">Choose by starting material</text>
+<text x="40" y="139" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="37" font-weight="400" text-anchor="start" letter-spacing="0">The first tool to try for each job</text>
+<path d="M40 174 L860 174" fill="none" stroke="#C9D5D2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="28" y="194" width="844" height="81" fill="#EDF2ED" rx="0"/>
+<text x="42" y="249" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="39" font-weight="400" text-anchor="start" letter-spacing="0">One script</text>
+<text x="850" y="249" fill="#006E65" font-family="Arial, Helvetica, sans-serif" font-size="39" font-weight="700" text-anchor="end" letter-spacing="0">HeyGen</text>
+<path d="M447 236 L503 236" fill="none" stroke="#006E65" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M503 236 L491.98568355682556 242.90542057297148" fill="none" stroke="#006E65" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M503 236 L491.98568355682556 229.09457942702852" fill="none" stroke="#006E65" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="42" y="340" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="39" font-weight="400" text-anchor="start" letter-spacing="0">Slides with notes</text>
+<text x="850" y="340" fill="#006E65" font-family="Arial, Helvetica, sans-serif" font-size="39" font-weight="700" text-anchor="end" letter-spacing="0">Synthesia</text>
+<path d="M447 327 L503 327" fill="none" stroke="#006E65" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M503 327 L491.98568355682556 333.9054205729715" fill="none" stroke="#006E65" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M503 327 L491.98568355682556 320.0945794270285" fill="none" stroke="#006E65" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="28" y="376" width="844" height="81" fill="#EDF2ED" rx="0"/>
+<text x="42" y="431" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="39" font-weight="400" text-anchor="start" letter-spacing="0">A decision tree</text>
+<text x="850" y="431" fill="#006E65" font-family="Arial, Helvetica, sans-serif" font-size="39" font-weight="700" text-anchor="end" letter-spacing="0">Colossyan</text>
+<path d="M447 418 L503 418" fill="none" stroke="#006E65" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M503 418 L491.98568355682556 424.9054205729715" fill="none" stroke="#006E65" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M503 418 L491.98568355682556 411.0945794270285" fill="none" stroke="#006E65" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="42" y="522" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="39" font-weight="400" text-anchor="start" letter-spacing="0">A product listing</text>
+<text x="850" y="522" fill="#006E65" font-family="Arial, Helvetica, sans-serif" font-size="39" font-weight="700" text-anchor="end" letter-spacing="0">Creatify</text>
+<path d="M447 509 L503 509" fill="none" stroke="#006E65" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M503 509 L491.98568355682556 515.9054205729715" fill="none" stroke="#006E65" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M503 509 L491.98568355682556 502.0945794270285" fill="none" stroke="#006E65" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="28" y="558" width="844" height="81" fill="#EDF2ED" rx="0"/>
+<text x="42" y="613" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="39" font-weight="400" text-anchor="start" letter-spacing="0">A batch of scripts</text>
+<text x="850" y="613" fill="#006E65" font-family="Arial, Helvetica, sans-serif" font-size="39" font-weight="700" text-anchor="end" letter-spacing="0">Wizstar</text>
+<path d="M447 600 L503 600" fill="none" stroke="#006E65" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M503 600 L491.98568355682556 606.9054205729715" fill="none" stroke="#006E65" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M503 600 L491.98568355682556 593.0945794270285" fill="none" stroke="#006E65" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="42" y="704" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="39" font-weight="400" text-anchor="start" letter-spacing="0">A photo and voice</text>
+<text x="850" y="704" fill="#006E65" font-family="Arial, Helvetica, sans-serif" font-size="39" font-weight="700" text-anchor="end" letter-spacing="0">D-ID</text>
+<path d="M447 691 L503 691" fill="none" stroke="#006E65" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M503 691 L491.98568355682556 697.9054205729715" fill="none" stroke="#006E65" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M503 691 L491.98568355682556 684.0945794270285" fill="none" stroke="#006E65" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="28" y="740" width="844" height="81" fill="#EDF2ED" rx="0"/>
+<text x="42" y="795" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="39" font-weight="400" text-anchor="start" letter-spacing="0">A queue of exports</text>
+<text x="850" y="795" fill="#006E65" font-family="Arial, Helvetica, sans-serif" font-size="39" font-weight="700" text-anchor="end" letter-spacing="0">AI Studios</text>
+<path d="M447 782 L503 782" fill="none" stroke="#006E65" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M503 782 L491.98568355682556 788.9054205729715" fill="none" stroke="#006E65" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M503 782 L491.98568355682556 775.0945794270285" fill="none" stroke="#006E65" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+</svg>

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hysune.github.io/ai-cutroom/sitemap.xml

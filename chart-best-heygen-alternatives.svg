@@ -1,0 +1,59 @@
+<svg id="full" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 655" width="900" height="655" role="img" aria-labelledby="title desc">
+<title id="title">When does a switch pay back?</title>
+<desc id="desc">A four-hour migration breaks even after 80 clips at three minutes saved, 40 clips at six minutes and 20 clips at twelve minutes</desc>
+<style>
+.compact{display:none}
+@media (max-width:640px){svg:not(:target) .wide{display:none}svg:not(:target) .compact{display:inline}}
+</style>
+<g class="wide">
+<rect x="0" y="0" width="900" height="655" fill="#FBFAF6" rx="0"/>
+<rect x="0" y="0" width="900" height="8" fill="#006E65" rx="0"/>
+<text x="42" y="55" fill="#006E65" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" letter-spacing="1.4">MIGRATION BUDGET</text>
+<text x="858" y="55" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="end" letter-spacing="1.4">FIG. 02</text>
+<text x="40" y="119" fill="#142F3D" font-family="Georgia, Times New Roman, serif" font-size="45" font-weight="700" text-anchor="start" letter-spacing="-0.7">When does a switch pay back?</text>
+<text x="42" y="165" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="400" text-anchor="start" letter-spacing="0">Four hours of setup time spread over a series of approved clips.</text>
+<path d="M42 194 L858 194" fill="none" stroke="#C9D5D2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="42" y="246" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" letter-spacing="1.4">TIME SAVED / CLIP</text>
+<text x="323" y="246" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" letter-spacing="1.4">CLIPS TO RECOVER SETUP TIME</text>
+<path d="M324 275 L324 506" fill="none" stroke="#4A606B" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="324" y="538" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="middle" letter-spacing="0">0</text>
+<path d="M444 275 L444 506" fill="none" stroke="#C9D5D2" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="444" y="538" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="middle" letter-spacing="0">20</text>
+<path d="M564 275 L564 506" fill="none" stroke="#C9D5D2" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="564" y="538" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="middle" letter-spacing="0">40</text>
+<path d="M684 275 L684 506" fill="none" stroke="#C9D5D2" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="684" y="538" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="middle" letter-spacing="0">60</text>
+<path d="M804 275 L804 506" fill="none" stroke="#C9D5D2" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="804" y="538" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="middle" letter-spacing="0">80</text>
+<text x="45" y="318" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" text-anchor="start" letter-spacing="0">3 minutes</text>
+<rect x="325" y="290" width="480" height="39" fill="#496B8E" rx="0"/>
+<text x="818" y="319" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" text-anchor="start" letter-spacing="0">80</text>
+<text x="45" y="400" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" text-anchor="start" letter-spacing="0">6 minutes</text>
+<rect x="325" y="372" width="240" height="39" fill="#006E65" rx="0"/>
+<text x="578" y="401" fill="#006E65" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" text-anchor="start" letter-spacing="0">40</text>
+<text x="45" y="482" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" text-anchor="start" letter-spacing="0">12 minutes</text>
+<rect x="325" y="454" width="120" height="39" fill="#496B8E" rx="0"/>
+<text x="458" y="483" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" text-anchor="start" letter-spacing="0">20</text>
+<path d="M42 588 L858 588" fill="none" stroke="#C9D5D2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="43" y="628" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="start" letter-spacing="0">Illustrative model. Break-even clips = 240 ÷ minutes saved per clip.</text>
+</g>
+<g class="compact" display="none">
+<rect x="0" y="0" width="900" height="655" fill="#FBFAF6" rx="0"/>
+<rect x="0" y="0" width="900" height="10" fill="#006E65" rx="0"/>
+<text x="38" y="77" fill="#142F3D" font-family="Georgia, Times New Roman, serif" font-size="51" font-weight="700" text-anchor="start" letter-spacing="-1">Break-even after a switch</text>
+<text x="40" y="139" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="37" font-weight="400" text-anchor="start" letter-spacing="0">Four hours of setup / time saved per clip</text>
+<path d="M40 174 L860 174" fill="none" stroke="#C9D5D2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="42" y="248" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="39" font-weight="400" text-anchor="start" letter-spacing="0">3 minutes saved</text>
+<text x="850" y="248" fill="#006E65" font-family="Arial, Helvetica, sans-serif" font-size="39" font-weight="700" text-anchor="end" letter-spacing="0">80 clips</text>
+<rect x="42" y="271" width="810" height="42" fill="#E8EAE4" rx="0"/>
+<rect x="42" y="271" width="810" height="42" fill="#496B8E" rx="0"/>
+<text x="42" y="387" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="39" font-weight="400" text-anchor="start" letter-spacing="0">6 minutes saved</text>
+<text x="850" y="387" fill="#006E65" font-family="Arial, Helvetica, sans-serif" font-size="39" font-weight="700" text-anchor="end" letter-spacing="0">40 clips</text>
+<rect x="42" y="410" width="810" height="42" fill="#E8EAE4" rx="0"/>
+<rect x="42" y="410" width="405" height="42" fill="#006E65" rx="0"/>
+<text x="42" y="526" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="39" font-weight="400" text-anchor="start" letter-spacing="0">12 minutes saved</text>
+<text x="850" y="526" fill="#006E65" font-family="Arial, Helvetica, sans-serif" font-size="39" font-weight="700" text-anchor="end" letter-spacing="0">20 clips</text>
+<rect x="42" y="549" width="810" height="42" fill="#E8EAE4" rx="0"/>
+<rect x="42" y="549" width="202.5" height="42" fill="#496B8E" rx="0"/>
+</g>
+</svg>

@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en" id="top"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>How AI Avatar Video Generators Turn Speech into a Moving Face · AI Cutroom</title>
+<meta name="description" content="Trace a sentence from speech to visible mouth shapes and finished video. Diagnose pronunciation, subtitle errors and lip movements separately."><meta name="theme-color" content="#ffffff">
+<meta property="og:site_name" content="AI Cutroom"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="article"><meta property="og:title" content="How AI Avatar Video Generators Turn Speech into a Moving Face"><meta property="og:description" content="Trace a sentence from speech to visible mouth shapes and finished video. Diagnose pronunciation, subtitle errors and lip movements separately.">
+<meta name="robots" content="max-image-preview:large"><link rel="canonical" href="https://hysune.github.io/ai-cutroom/how-ai-avatar-video-generators-work.html"><link rel="alternate" type="application/rss+xml" href="https://hysune.github.io/ai-cutroom/feed.xml" title="AI Cutroom"><meta property="og:url" content="https://hysune.github.io/ai-cutroom/how-ai-avatar-video-generators-work.html"><meta property="og:image" content="https://hysune.github.io/ai-cutroom/cover-speech-model.webp">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","@id":"https://hysune.github.io/ai-cutroom/how-ai-avatar-video-generators-work.html#article","url":"https://hysune.github.io/ai-cutroom/how-ai-avatar-video-generators-work.html","headline":"How AI Avatar Video Generators Turn Speech into a Moving Face","description":"Trace a sentence from speech to visible mouth shapes and finished video. Diagnose pronunciation, subtitle errors and lip movements separately.","mainEntityOfPage":{"@type":"WebPage","@id":"https://hysune.github.io/ai-cutroom/how-ai-avatar-video-generators-work.html","breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"AI Cutroom","item":"https://hysune.github.io/ai-cutroom/"},{"@type":"ListItem","position":2,"name":"Research","item":"https://hysune.github.io/ai-cutroom/research.html"},{"@type":"ListItem","position":3,"name":"How AI Avatar Video Generators Turn Speech into a Moving Face","item":"https://hysune.github.io/ai-cutroom/how-ai-avatar-video-generators-work.html"}]}},"isPartOf":{"@type":"Blog","@id":"https://hysune.github.io/ai-cutroom/#blog","name":"AI Cutroom","url":"https://hysune.github.io/ai-cutroom/","description":"A journal about making videos with AI. Compare tools, plan a production budget and take a closer look at how digital presenters work.","inLanguage":"en","isPartOf":{"@type":"WebSite","@id":"https://hysune.github.io/ai-cutroom/#website","name":"AI Cutroom","url":"https://hysune.github.io/ai-cutroom/","inLanguage":"en","publisher":{"@type":"Organization","@id":"https://hysune.github.io/ai-cutroom/#publisher","name":"AI Cutroom","url":"https://hysune.github.io/ai-cutroom/","logo":{"@type":"ImageObject","url":"https://hysune.github.io/ai-cutroom/mark.svg"}}}},"publisher":{"@id":"https://hysune.github.io/ai-cutroom/#publisher"},"image":"https://hysune.github.io/ai-cutroom/cover-speech-model.webp","datePublished":"2026-12-30","articleSection":"Research","inLanguage":"en","citation":[{"@type":"CreativeWork","url":"https://learn.microsoft.com/en-us/azure/ai-services/speech-service/text-to-speech-avatar/what-is-text-to-speech-avatar"},{"@type":"CreativeWork","url":"https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-speech-synthesis-viseme"},{"@type":"CreativeWork","url":"https://isle.hanover.edu/Ch12Speech/Ch12Coarticulation.html"},{"@type":"CreativeWork","url":"https://arxiv.org/pdf/2008.10010"}]}</script>
+<link rel="icon" href="mark.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css"><script defer src="search-index.js"></script><script defer src="app.js"></script></head>
+<body data-page="Research" data-kind="article"><a class="skip" href="#content">Skip to content</a><header class="mast"><div class="wrap headbar">
+ <a class="brand" href="index.html"><img src="mark.svg" alt="" width="36" height="36">AI Cutroom</a><nav id="nav" aria-label="Main"><a href="index.html" >Home</a><a href="guides.html" >Guides</a><a href="comparisons.html" >Comparisons</a><a href="reviews.html" >Reviews</a><a href="research.html" aria-current="page">Research</a><a href="about.html" >About</a></nav>
+ <div class="tools"><button class="search-button" aria-label="Search articles" aria-haspopup="dialog" title="Search articles (/)"><svg aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"><circle cx="10.8" cy="10.8" r="7.7"/><path d="m16.5 16.5 5 5"/></svg></button>
+ <a href="saved.html" class="saved" aria-label="Saved articles" ><svg aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M5 4a1.5 1.5 0 0 1 1.5-1.5h11A1.5 1.5 0 0 1 19 4v17l-7-4.5L5 21z"/></svg><span>Saved</span></a>
+ <button class="menu" aria-expanded="false" aria-controls="nav" aria-label="Menu"><svg aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M2 6h20M2 12h20M2 18h20"/></svg><svg aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="m5 5 14 14M5 19 19 5"/></svg></button></div></div></header><main id="content" class="wrap"><div class="progress" aria-hidden="true"></div><article class="read">
+ <header class="article-head"><a class="cat" href="research.html">Explainer</a><h1>How AI Avatar Video Generators Turn Speech into a Moving Face</h1>
+ <div class="byline"><span class="time"><time datetime="2026-12-30">Dec 30, 2026</time><span>5 min read</span></span><div class="article-tools"><button class="save" data-save="how-ai-avatar-video-generators-work" aria-pressed="false" aria-label="Save article" title="Save article"><svg aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M5 4a1.5 1.5 0 0 1 1.5-1.5h11A1.5 1.5 0 0 1 19 4v17l-7-4.5L5 21z"/></svg></button><button class="copy" aria-label="Copy link" title="Copy link"><svg aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.6 1.6M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.6-1.6"/></svg></button></div></div></header>
+ <div class="read-grid">
+ <aside class="side"><img class="art" src="cover-speech-model.webp" alt="" fetchpriority="high"><nav aria-label="Contents"><strong>On this page</strong><ol><li><a href="#three-routes-to-a-talking-face">Three routes to a talking face</a></li><li><a href="#stage-1-turn-words-into-sound">Stage 1 — turn words into sound</a></li><li><a href="#stage-2-find-the-visible-gestures">Stage 2 — find the visible gestures</a></li><li><a href="#stage-3-make-the-movement-fit-the-face">Stage 3 — make the movement fit the face</a></li><li><a href="#stage-4-assemble-the-finished-video">Stage 4 — assemble the finished video</a></li><li><a href="#diagnose-the-problem-before-spending-another-credit">Diagnose the problem before spending another credit</a></li></ol></nav></aside>
+ <div class="prose"><details class="mobile-toc"><summary>On this page</summary><ol><li><a href="#three-routes-to-a-talking-face">Three routes to a talking face</a></li><li><a href="#stage-1-turn-words-into-sound">Stage 1 — turn words into sound</a></li><li><a href="#stage-2-find-the-visible-gestures">Stage 2 — find the visible gestures</a></li><li><a href="#stage-3-make-the-movement-fit-the-face">Stage 3 — make the movement fit the face</a></li><li><a href="#stage-4-assemble-the-finished-video">Stage 4 — assemble the finished video</a></li><li><a href="#diagnose-the-problem-before-spending-another-credit">Diagnose the problem before spending another credit</a></li></ol></details><p>Say <strong>“Maybe Ben packed both maps”</strong> while watching your reflection. At the beginning of <em>maybe</em>, <em>Ben</em> and <em>packed</em>, your lips meet. You hear three different consonants. From across the room, the three gestures look remarkably similar.</p>
+<p>That small experiment explains one of the main problems an AI avatar generator has to solve. It needs to turn a stream of sound into a believable sequence of visible movements. A script tells it which words to say. The recording tells it when those movements need to happen.</p>
+<p>This explanation draws on Microsoft’s speech documentation and the published Wav2Lip research linked below. They illustrate two approaches to animation. A particular commercial product may use a different method.</p>
+<h2 id="three-routes-to-a-talking-face">Three routes to a talking face</h2>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Scrollable comparison"><table>
+<thead>
+<tr>
+<th>What you supply</th>
+<th>What the system has to produce</th>
+<th>What can go wrong</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Text and a virtual presenter</td>
+<td>A voice performance and matching movement</td>
+<td>A name is spoken incorrectly</td>
+</tr>
+<tr>
+<td>A still portrait and audio</td>
+<td>Motion for a face captured in one pose</td>
+<td>The mouth moves while the rest of the face looks frozen</td>
+</tr>
+<tr>
+<td>Existing footage and replacement speech</td>
+<td>New speech movements that fit the original shot</td>
+<td>A head turn or visible hand complicates the edit</td>
+</tr>
+</tbody></table></div>
+<p>The terms <em>talking photo</em>, <em>text-to-speech avatar</em> and <em>lip sync</em> often appear in the same editor. They describe different starting conditions. A still picture contains no record of how the person moves. A video already contains motion that the new performance needs to respect.</p>
+<p><a href="chart-how-ai-avatar-video-generators-work.svg#full" title="Open the full-size chart"><img src="chart-how-ai-avatar-video-generators-work.svg" alt="Text becomes timed speech or a recording supplies it. Motion is then generated, rendered and combined with captions."></a></p>
+<p class="full-link"><a href="chart-how-ai-avatar-video-generators-work.svg#full">View full-size chart</a></p>
+<p><em>Two entry points for one spoken line. A recorded voice supplies timing directly. Captions can still be corrected independently in an editor with a separate text track.</em></p>
+<h2 id="stage-1-turn-words-into-sound">Stage 1 — turn words into sound</h2>
+<p>Imagine a presenter reading “Gate B12 opens at 8:05.” Does B12 mean “bee twelve” or “bee one two”? A voice system has to pick a reading. The writer can remove that ambiguity by spelling out the intended words in the spoken script.</p>
+<p>A text-to-speech system produces the audio, including the length of each pause and vowel. In a workflow that accepts an existing recording, the speaker has already made those decisions. <a href="https://learn.microsoft.com/en-us/azure/ai-services/speech-service/text-to-speech-avatar/what-is-text-to-speech-avatar">Microsoft’s overview of speech avatars</a> describes how speech and visual synthesis work together in one implementation.</p>
+<p>Listen once with the screen turned away. If the gate number already sounds wrong, changing the face won’t fix it.</p>
+<h2 id="stage-2-find-the-visible-gestures">Stage 2 — find the visible gestures</h2>
+<p>A <strong>phoneme</strong> is a speech sound that can distinguish words in a language. A <strong>viseme</strong> represents what a speech sound looks like on a face. Several phonemes can share a visible gesture. In <a href="https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-speech-synthesis-viseme">Microsoft’s example mapping</a>, the sounds represented by <em>p</em>, <em>b</em> and <em>m</em> all map to viseme 21.</p>
+<p>An animation system can use a timeline of these gestures to drive a face. For a three-dimensional model, a set of numerical weights can control how much the jaw opens or the lips round. Animators call these controls <em>blend shapes</em>.</p>
+<p>Try saying “see” and then “soon.” Both words start with the same consonant, but your lips may already be preparing for the vowel while you make the first sound. This overlap, called <a href="https://isle.hanover.edu/Ch12Speech/Ch12Coarticulation.html">coarticulation</a>, helps explain why simply swapping one mouth picture for another can look mechanical.</p>
+<h2 id="stage-3-make-the-movement-fit-the-face">Stage 3 — make the movement fit the face</h2>
+<p>Some systems generate pixels directly. The researchers behind <a href="https://arxiv.org/pdf/2008.10010">Wav2Lip</a> trained a model to create mouth movements from speech and visual input. A separate, pretrained network judged how well the generated face matched the sound during training.</p>
+<p>That research illustrates one approach. A commercial editor may use a different architecture. Seeing a convincing result tells you very little about which model or training method produced it.</p>
+<p>Watch what happens between words. A convincing mouth closure can sit beside a flickering jawline. A beautifully rendered face can drift ahead of the audio. These are different defects, so a useful review records them separately.</p>
+<h2 id="stage-4-assemble-the-finished-video">Stage 4 — assemble the finished video</h2>
+<p>The editor combines the presenter, audio, backgrounds, captions and cuts. A production error at this stage can undo an otherwise good generation. For example, trimming a few frames from the picture while leaving the audio in place can make every subsequent word look late or early.</p>
+<p>At 30 frames per second, three frames span 100 milliseconds. That conversion is useful for describing a fault to an editor. It doesn’t establish a universal threshold for what viewers can perceive.</p>
+<h2 id="diagnose-the-problem-before-spending-another-credit">Diagnose the problem before spending another credit</h2>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Scrollable comparison"><table>
+<thead>
+<tr>
+<th>Symptom</th>
+<th>First check</th>
+<th>Smallest useful change</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>“B12” sounds wrong with eyes closed</td>
+<td>Spoken script</td>
+<td>Spell out the number</td>
+</tr>
+<tr>
+<td>Speech is right but the subtitle says “be twelve”</td>
+<td>Caption track</td>
+<td>Correct the displayed text</td>
+</tr>
+<tr>
+<td>The mouth looks early throughout the clip</td>
+<td>Original render versus edited export</td>
+<td>Inspect audio alignment on the timeline</td>
+</tr>
+<tr>
+<td>Only the head turn looks strange</td>
+<td>Frames immediately before and after the turn</td>
+<td>Try a steadier source shot</td>
+</tr>
+<tr>
+<td>The face is fine but the demonstration feels rushed</td>
+<td>Narration against screen actions</td>
+<td>Add a pause before the next instruction</td>
+</tr>
+</tbody></table></div>
+<p>If you’re still choosing an input format, the <a href="best-ai-avatar-video-generators.html">avatar generator buying guide</a> pairs each format with a production example.</p>
+<p>For a quick diagnostic, record the opening sentence twice, first at a comfortable pace and then with a long pause after “Ben.” Use the same portrait for both takes. If the pause in the second version looks like continued speech, you’ve isolated a problem that a pronunciation change won’t solve. The <a href="ai-avatar-lip-sync-benchmark.html">lip-sync exercise</a> includes a longer passage and a scoring guide.</p>
+</div>
+ </div></article>
+ <section class="feed"><div class="section-head"><h2>Related articles</h2></div><div class="cards"><article class="card" data-topic="Guides" data-id="best-ai-avatar-video-generators"><a href="best-ai-avatar-video-generators.html" class="entry"><img class="art" src="cover-avatar-scan.webp" alt="" loading="lazy"><div class="card-copy"><span class="cat">Buying guide</span><h3>7 Best AI Avatar Video Generators by Production Task</h3><p>Compare seven AI avatar generators by input, editing controls and delivery limits. Choose a tool for a presenter, training deck, catalog or product ad.</p><span class="time"><time datetime="2026-12-30">Dec 30, 2026</time><span>5 min read</span></span></div></a><button class="save" data-save="best-ai-avatar-video-generators" aria-pressed="false" aria-label="Save article" title="Save article"><svg aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M5 4a1.5 1.5 0 0 1 1.5-1.5h11A1.5 1.5 0 0 1 19 4v17l-7-4.5L5 21z"/></svg></button></article><article class="card" data-topic="Research" data-id="ai-avatar-lip-sync-benchmark"><a href="ai-avatar-lip-sync-benchmark.html" class="entry"><img class="art" src="cover-lip-wave.webp" alt="" loading="lazy"><div class="card-copy"><span class="cat">Research notes</span><h3>AI Avatar Lip-Sync Benchmark: Timing vs. Viewer Preference</h3><p>Compare human ratings and vote shares from the ReSyncED study, then use a repeatable test script and scoring guide for your own avatar shortlist.</p><span class="time"><time datetime="2026-12-30">Dec 30, 2026</time><span>5 min read</span></span></div></a><button class="save" data-save="ai-avatar-lip-sync-benchmark" aria-pressed="false" aria-label="Save article" title="Save article"><svg aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M5 4a1.5 1.5 0 0 1 1.5-1.5h11A1.5 1.5 0 0 1 19 4v17l-7-4.5L5 21z"/></svg></button></article><article class="card" data-topic="Research" data-id="ai-avatar-video-pricing"><a href="ai-avatar-video-pricing.html" class="entry"><img class="art" src="cover-production-budget.webp" alt="" loading="lazy"><div class="card-copy"><span class="cat">Pricing analysis</span><h3>AI Avatar Video Pricing: What Do 12 Approved Clips Cost?</h3><p>Compare five paid avatar video plans on twelve one-minute clips and three full retakes. See the per-clip cost, remaining capacity and billing commitment.</p><span class="time"><time datetime="2026-12-30">Dec 30, 2026</time><span>4 min read</span></span></div></a><button class="save" data-save="ai-avatar-video-pricing" aria-pressed="false" aria-label="Save article" title="Save article"><svg aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M5 4a1.5 1.5 0 0 1 1.5-1.5h11A1.5 1.5 0 0 1 19 4v17l-7-4.5L5 21z"/></svg></button></article></div></section></main><footer><div class="wrap foot"><a class="brand" href="index.html"><img src="mark.svg" alt="" width="36" height="36">AI Cutroom</a><div class="footlinks"><a href="about.html">About &amp; methodology</a><a href="feed.xml">RSS feed</a><a href="#top">Back to top</a></div></div></footer>
+<dialog id="search" aria-label="Search articles"><form method="dialog"><svg aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"><circle cx="10.8" cy="10.8" r="7.7"/><path d="m16.5 16.5 5 5"/></svg><input type="search" autocomplete="off" aria-label="Search articles" placeholder="Search articles, products, topics…" autofocus><button aria-label="Close search"><svg aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="m5 5 14 14M5 19 19 5"/></svg></button></form><div id="results" aria-live="polite"></div></dialog>
+<dialog id="chart" aria-label="Full-size chart"><form method="dialog"><button aria-label="Close chart"><svg aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="m5 5 14 14M5 19 19 5"/></svg></button></form><div class="chart-inner" tabindex="0"><img alt=""></div></dialog>
+<div role="status" id="announce"></div></body></html>

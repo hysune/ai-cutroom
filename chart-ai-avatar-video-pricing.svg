@@ -1,0 +1,78 @@
+<svg id="full" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 805" width="900" height="805" role="img" aria-labelledby="title desc">
+<title id="title">Cost per approved video</title>
+<desc id="desc">Cost per approved clip at twelve deliveries. Synthesia costs $1.58, three monthly plans cost $2.42 each, and Colossyan costs $4.92 per clip with twelve equally busy months</desc>
+<style>
+.compact{display:none}
+@media (max-width:640px){svg:not(:target) .wide{display:none}svg:not(:target) .compact{display:inline}}
+</style>
+<g class="wide">
+<rect x="0" y="0" width="900" height="805" fill="#FBFAF6" rx="0"/>
+<rect x="0" y="0" width="900" height="8" fill="#006E65" rx="0"/>
+<text x="42" y="55" fill="#006E65" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" letter-spacing="1.4">PRODUCTION COSTS  /  USD</text>
+<text x="858" y="55" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="end" letter-spacing="1.4">FIG. 05</text>
+<text x="40" y="119" fill="#142F3D" font-family="Georgia, Times New Roman, serif" font-size="45" font-weight="700" text-anchor="start" letter-spacing="-0.7">Cost per approved video</text>
+<text x="42" y="165" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="400" text-anchor="start" letter-spacing="0">Twelve one-minute deliveries and three full retakes.</text>
+<path d="M42 194 L858 194" fill="none" stroke="#C9D5D2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M347 258 L347 584" fill="none" stroke="#4A606B" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="347" y="616" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="middle" letter-spacing="0">$0</text>
+<path d="M434.6 258 L434.6 584" fill="none" stroke="#C9D5D2" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="434.6" y="616" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="middle" letter-spacing="0">$1</text>
+<path d="M522.2 258 L522.2 584" fill="none" stroke="#C9D5D2" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="522.2" y="616" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="middle" letter-spacing="0">$2</text>
+<path d="M609.8 258 L609.8 584" fill="none" stroke="#C9D5D2" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="609.8" y="616" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="middle" letter-spacing="0">$3</text>
+<path d="M697.4 258 L697.4 584" fill="none" stroke="#C9D5D2" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="697.4" y="616" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="middle" letter-spacing="0">$4</text>
+<path d="M785 258 L785 584" fill="none" stroke="#C9D5D2" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="785" y="616" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="middle" letter-spacing="0">$5</text>
+<text x="43" y="300" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" text-anchor="start" letter-spacing="0">Synthesia Starter</text>
+<rect x="348" y="272" width="137.7" height="37" fill="#006E65" rx="0"/>
+<text x="495.7" y="299" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" text-anchor="start" letter-spacing="0">$1.58</text>
+<text x="43" y="366" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" text-anchor="start" letter-spacing="0">HeyGen Creator</text>
+<rect x="348" y="338" width="210.70000000000005" height="37" fill="#006E65" rx="0"/>
+<text x="568.7" y="365" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" text-anchor="start" letter-spacing="0">$2.42</text>
+<text x="43" y="432" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" text-anchor="start" letter-spacing="0">AI Studios Personal</text>
+<rect x="348" y="404" width="210.70000000000005" height="37" fill="#006E65" rx="0"/>
+<text x="568.7" y="431" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" text-anchor="start" letter-spacing="0">$2.42</text>
+<text x="43" y="498" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" text-anchor="start" letter-spacing="0">Elai Creator</text>
+<rect x="348" y="470" width="210.70000000000005" height="37" fill="#006E65" rx="0"/>
+<text x="568.7" y="497" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" text-anchor="start" letter-spacing="0">$2.42</text>
+<text x="43" y="564" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" letter-spacing="0">Colossyan Professional*</text>
+<rect x="348" y="536" width="429.70000000000005" height="37" fill="#B74828" rx="0"/>
+<text x="787.7" y="563" fill="#B74828" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" text-anchor="start" letter-spacing="0">$4.92</text>
+<rect x="46" y="660" width="23" height="23" fill="#006E65" rx="0"/>
+<text x="81" y="680" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400" text-anchor="start" letter-spacing="0">Billed monthly</text>
+<rect x="372" y="660" width="23" height="23" fill="#B74828" rx="0"/>
+<text x="408" y="680" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400" text-anchor="start" letter-spacing="0">Annual fee allocated monthly</text>
+<path d="M42 738 L858 738" fill="none" stroke="#C9D5D2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="43" y="778" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="start" letter-spacing="0">Plan prices, Dec 2026. *Colossyan assumes 12 equally busy months.</text>
+</g>
+<g class="compact" display="none">
+<rect x="0" y="0" width="900" height="805" fill="#FBFAF6" rx="0"/>
+<rect x="0" y="0" width="900" height="10" fill="#006E65" rx="0"/>
+<text x="38" y="77" fill="#142F3D" font-family="Georgia, Times New Roman, serif" font-size="51" font-weight="700" text-anchor="start" letter-spacing="-1">Cost per approved clip</text>
+<text x="40" y="139" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="37" font-weight="400" text-anchor="start" letter-spacing="0">12 deliveries and 3 retakes, one minute each</text>
+<path d="M40 174 L860 174" fill="none" stroke="#C9D5D2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="42" y="238" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="39" font-weight="400" text-anchor="start" letter-spacing="0">Synthesia Starter</text>
+<text x="850" y="238" fill="#006E65" font-family="Arial, Helvetica, sans-serif" font-size="39" font-weight="700" text-anchor="end" letter-spacing="0">$1.58</text>
+<rect x="42" y="256" width="810" height="29" fill="#E8EAE4" rx="0"/>
+<rect x="42" y="256" width="256.5" height="29" fill="#006E65" rx="0"/>
+<text x="42" y="343" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="39" font-weight="400" text-anchor="start" letter-spacing="0">HeyGen Creator</text>
+<text x="850" y="343" fill="#006E65" font-family="Arial, Helvetica, sans-serif" font-size="39" font-weight="700" text-anchor="end" letter-spacing="0">$2.42</text>
+<rect x="42" y="361" width="810" height="29" fill="#E8EAE4" rx="0"/>
+<rect x="42" y="361" width="391.5" height="29" fill="#006E65" rx="0"/>
+<text x="42" y="448" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="39" font-weight="400" text-anchor="start" letter-spacing="0">AI Studios Personal</text>
+<text x="850" y="448" fill="#006E65" font-family="Arial, Helvetica, sans-serif" font-size="39" font-weight="700" text-anchor="end" letter-spacing="0">$2.42</text>
+<rect x="42" y="466" width="810" height="29" fill="#E8EAE4" rx="0"/>
+<rect x="42" y="466" width="391.5" height="29" fill="#006E65" rx="0"/>
+<text x="42" y="553" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="39" font-weight="400" text-anchor="start" letter-spacing="0">Elai Creator</text>
+<text x="850" y="553" fill="#006E65" font-family="Arial, Helvetica, sans-serif" font-size="39" font-weight="700" text-anchor="end" letter-spacing="0">$2.42</text>
+<rect x="42" y="571" width="810" height="29" fill="#E8EAE4" rx="0"/>
+<rect x="42" y="571" width="391.5" height="29" fill="#006E65" rx="0"/>
+<text x="42" y="658" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="39" font-weight="400" text-anchor="start" letter-spacing="0">Colossyan Professional*</text>
+<text x="850" y="658" fill="#B74828" font-family="Arial, Helvetica, sans-serif" font-size="39" font-weight="700" text-anchor="end" letter-spacing="0">$4.92</text>
+<rect x="42" y="676" width="810" height="29" fill="#E8EAE4" rx="0"/>
+<rect x="42" y="676" width="796.5" height="29" fill="#B74828" rx="0"/>
+<text x="42" y="771" fill="#B74828" font-family="Arial, Helvetica, sans-serif" font-size="37" font-weight="400" text-anchor="start" letter-spacing="0">*Annual fee across 12 equally busy months.</text>
+</g>
+</svg>

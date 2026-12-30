@@ -1,0 +1,69 @@
+<svg id="full" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 740" width="900" height="740" role="img" aria-labelledby="title desc">
+<title id="title">One script, two ways to deliver</title>
+<desc id="desc">A single training master separates into an interactive hosted exercise and an offline linear video</desc>
+<style>
+.compact{display:none}
+@media (max-width:640px){svg:not(:target) .wide{display:none}svg:not(:target) .compact{display:inline}}
+</style>
+<g class="wide">
+<rect x="0" y="0" width="900" height="740" fill="#FBFAF6" rx="0"/>
+<rect x="0" y="0" width="900" height="8" fill="#006E65" rx="0"/>
+<text x="42" y="55" fill="#006E65" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" letter-spacing="1.4">TRAINING DELIVERY</text>
+<text x="858" y="55" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="end" letter-spacing="1.4">FIG. 03</text>
+<text x="40" y="119" fill="#142F3D" font-family="Georgia, Times New Roman, serif" font-size="45" font-weight="700" text-anchor="start" letter-spacing="-0.7">One script, two ways to deliver</text>
+<text x="42" y="165" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="400" text-anchor="start" letter-spacing="0">Keep a linear copy when learners also need offline access.</text>
+<path d="M42 194 L858 194" fill="none" stroke="#C9D5D2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="185" y="229" width="530" height="84" fill="#142F3D" rx="6"/>
+<text x="450" y="282" fill="#FBFAF6" font-family="Arial, Helvetica, sans-serif" font-size="31" font-weight="700" text-anchor="middle" letter-spacing="0">Approved 90-second lesson</text>
+<path d="M450 313 L450 348" fill="none" stroke="#006E65" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M233 348 L667 348" fill="none" stroke="#006E65" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M233 348 L233 382" fill="none" stroke="#006E65" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M233 382 L226.09457942702852 370.98568355682556" fill="none" stroke="#006E65" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M233 382 L239.90542057297148 370.98568355682556" fill="none" stroke="#006E65" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="42" y="395" width="382" height="237" fill="#D4ECE5" rx="8"/>
+<rect x="197" y="417" width="72" height="46" fill="#006E65" rx="4"/>
+<path d="M233 427 L233 439" fill="none" stroke="#FBFAF6" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M217 439 L249 439" fill="none" stroke="#FBFAF6" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M217 439 L217 451" fill="none" stroke="#FBFAF6" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M249 439 L249 451" fill="none" stroke="#FBFAF6" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="233" y="514" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="700" text-anchor="middle" letter-spacing="0">Hosted exercise</text>
+<text x="233" y="561" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="400" text-anchor="middle" letter-spacing="0">Let learners choose</text>
+<text x="233" y="597" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="400" text-anchor="middle" letter-spacing="0">a path in the player.</text>
+<path d="M667 348 L667 382" fill="none" stroke="#006E65" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M667 382 L660.0945794270285 370.98568355682556" fill="none" stroke="#006E65" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M667 382 L673.9054205729715 370.98568355682556" fill="none" stroke="#006E65" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="476" y="395" width="382" height="237" fill="#F9DDCC" rx="8"/>
+<rect x="631" y="417" width="72" height="46" fill="#B74828" rx="4"/>
+<path d="M659 427 l20 13 -20 13 Z" fill="#FBFAF6" stroke="#FBFAF6" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="667" y="514" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="700" text-anchor="middle" letter-spacing="0">Offline MP4</text>
+<text x="667" y="561" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="400" text-anchor="middle" letter-spacing="0">Explain the answer</text>
+<text x="667" y="597" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="400" text-anchor="middle" letter-spacing="0">in a linear scene.</text>
+<path d="M42 673 L858 673" fill="none" stroke="#C9D5D2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="43" y="713" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="start" letter-spacing="0">Workflow example based on Synthesia’s interactive download rules.</text>
+</g>
+<g class="compact" display="none">
+<rect x="0" y="0" width="900" height="740" fill="#FBFAF6" rx="0"/>
+<rect x="0" y="0" width="900" height="10" fill="#006E65" rx="0"/>
+<text x="38" y="77" fill="#142F3D" font-family="Georgia, Times New Roman, serif" font-size="51" font-weight="700" text-anchor="start" letter-spacing="-1">Two ways to deliver training</text>
+<text x="40" y="139" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="37" font-weight="400" text-anchor="start" letter-spacing="0">Start with one approved 90-second lesson</text>
+<path d="M40 174 L860 174" fill="none" stroke="#C9D5D2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="100" y="214" width="700" height="89" fill="#142F3D" rx="8"/>
+<text x="450" y="273" fill="#FBFAF6" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="700" text-anchor="middle" letter-spacing="0">One script</text>
+<path d="M450 305 L450 347" fill="none" stroke="#006E65" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M237 347 L663 347" fill="none" stroke="#006E65" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M237 347 L237 396" fill="none" stroke="#006E65" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M237 396 L230.09457942702852 384.98568355682556" fill="none" stroke="#006E65" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M237 396 L243.90542057297148 384.98568355682556" fill="none" stroke="#006E65" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="36" y="414" width="402" height="269" fill="#D4ECE5" rx="9"/>
+<text x="237" y="488" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="43" font-weight="700" text-anchor="middle" letter-spacing="0">Hosted quiz</text>
+<text x="237" y="567" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="39" font-weight="400" text-anchor="middle" letter-spacing="0">Let learners</text>
+<text x="237" y="618" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="39" font-weight="400" text-anchor="middle" letter-spacing="0">pick a path.</text>
+<path d="M663 347 L663 396" fill="none" stroke="#006E65" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M663 396 L656.0945794270285 384.98568355682556" fill="none" stroke="#006E65" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M663 396 L669.9054205729715 384.98568355682556" fill="none" stroke="#006E65" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="462" y="414" width="402" height="269" fill="#F9DDCC" rx="9"/>
+<text x="663" y="488" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="43" font-weight="700" text-anchor="middle" letter-spacing="0">Offline MP4</text>
+<text x="663" y="567" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="39" font-weight="400" text-anchor="middle" letter-spacing="0">Explain the</text>
+<text x="663" y="618" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="39" font-weight="400" text-anchor="middle" letter-spacing="0">correct answer.</text>
+</g>
+</svg>

@@ -1,0 +1,82 @@
+<svg id="full" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 767" width="900" height="767" role="img" aria-labelledby="title desc">
+<title id="title">Which version won more votes?</title>
+<desc id="desc">Viewer preference for Wav2Lip versus Wav2Lip plus GAN. Dubbed 34.3% vs 60.2%, random 29.1% vs 64.5%, translated 41.2% vs 51.2%</desc>
+<style>
+.compact{display:none}
+@media (max-width:640px){svg:not(:target) .wide{display:none}svg:not(:target) .compact{display:inline}}
+</style>
+<g class="wide">
+<rect x="0" y="0" width="900" height="767" fill="#FBFAF6" rx="0"/>
+<rect x="0" y="0" width="900" height="8" fill="#006E65" rx="0"/>
+<text x="42" y="55" fill="#006E65" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" letter-spacing="1.4">RESYNCED  /  VIEWER PREFERENCE</text>
+<text x="858" y="55" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="end" letter-spacing="1.4">FIG. 09</text>
+<text x="40" y="119" fill="#142F3D" font-family="Georgia, Times New Roman, serif" font-size="45" font-weight="700" text-anchor="start" letter-spacing="-0.7">Which version won more votes?</text>
+<text x="42" y="165" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="400" text-anchor="start" letter-spacing="0">Share of all votes in each speech condition. Other entries omitted.</text>
+<path d="M42 194 L858 194" fill="none" stroke="#C9D5D2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="57" cy="245" r="11" fill="#496B8E"/>
+<text x="85" y="254" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" text-anchor="start" letter-spacing="0">Wav2Lip</text>
+<circle cx="393" cy="245" r="11" fill="#006E65"/>
+<text x="422" y="254" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" text-anchor="start" letter-spacing="0">Wav2Lip + GAN</text>
+<path d="M281 302 L281 612" fill="none" stroke="#4A606B" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="281" y="644" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="middle" letter-spacing="0">0%</text>
+<path d="M392.6 302 L392.6 612" fill="none" stroke="#C9D5D2" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="392.6" y="644" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="middle" letter-spacing="0">15%</text>
+<path d="M504.2 302 L504.2 612" fill="none" stroke="#C9D5D2" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="504.2" y="644" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="middle" letter-spacing="0">30%</text>
+<path d="M615.8 302 L615.8 612" fill="none" stroke="#C9D5D2" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="615.8" y="644" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="middle" letter-spacing="0">45%</text>
+<path d="M727.4 302 L727.4 612" fill="none" stroke="#C9D5D2" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="727.4" y="644" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="middle" letter-spacing="0">60%</text>
+<path d="M839 302 L839 612" fill="none" stroke="#C9D5D2" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="839" y="644" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="middle" letter-spacing="0">75%</text>
+<text x="42" y="361" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" text-anchor="start" letter-spacing="0">Dubbed speech</text>
+<path d="M536.192 352 L728.8879999999999 352" fill="none" stroke="#77B1A8" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="536.192" cy="352" r="12" fill="#496B8E"/>
+<circle cx="728.8879999999999" cy="352" r="12" fill="#006E65"/>
+<text x="515.192" y="361" fill="#496B8E" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" text-anchor="end" letter-spacing="0">34.3%</text>
+<text x="749.8879999999999" y="361" fill="#006E65" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" text-anchor="start" letter-spacing="0">60.2%</text>
+<text x="42" y="466" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" text-anchor="start" letter-spacing="0">Unrelated audio</text>
+<path d="M497.504 457 L760.88 457" fill="none" stroke="#77B1A8" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="497.504" cy="457" r="12" fill="#496B8E"/>
+<circle cx="760.88" cy="457" r="12" fill="#006E65"/>
+<text x="476.504" y="466" fill="#496B8E" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" text-anchor="end" letter-spacing="0">29.1%</text>
+<text x="781.88" y="466" fill="#006E65" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" text-anchor="start" letter-spacing="0">64.5%</text>
+<text x="42" y="571" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" text-anchor="start" letter-spacing="0">Translated TTS</text>
+<path d="M587.528 562 L661.9280000000001 562" fill="none" stroke="#77B1A8" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="587.528" cy="562" r="12" fill="#496B8E"/>
+<circle cx="661.9280000000001" cy="562" r="12" fill="#006E65"/>
+<text x="566.528" y="571" fill="#496B8E" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" text-anchor="end" letter-spacing="0">41.2%</text>
+<text x="682.9280000000001" y="571" fill="#006E65" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" text-anchor="start" letter-spacing="0">51.2%</text>
+<path d="M42 700 L858 700" fill="none" stroke="#C9D5D2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="43" y="740" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="start" letter-spacing="0">Prajwal et al., Wav2Lip, Table 2. The study compared research models.</text>
+</g>
+<g class="compact" display="none">
+<rect x="0" y="0" width="900" height="767" fill="#FBFAF6" rx="0"/>
+<rect x="0" y="0" width="900" height="10" fill="#006E65" rx="0"/>
+<text x="38" y="77" fill="#142F3D" font-family="Georgia, Times New Roman, serif" font-size="51" font-weight="700" text-anchor="start" letter-spacing="-1">Which clip won more votes?</text>
+<text x="40" y="139" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="37" font-weight="400" text-anchor="start" letter-spacing="0">Viewer preference in the ReSyncED study</text>
+<path d="M40 174 L860 174" fill="none" stroke="#C9D5D2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="62" cy="238" r="15" fill="#496B8E"/>
+<text x="98" y="252" fill="#496B8E" font-family="Arial, Helvetica, sans-serif" font-size="39" font-weight="700" text-anchor="start" letter-spacing="0">Wav2Lip</text>
+<circle cx="457" cy="238" r="15" fill="#006E65"/>
+<text x="491" y="252" fill="#006E65" font-family="Arial, Helvetica, sans-serif" font-size="39" font-weight="700" text-anchor="start" letter-spacing="0">Wav2Lip + GAN</text>
+<text x="43" y="334" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="700" text-anchor="start" letter-spacing="0">Dubbed speech</text>
+<path d="M402.15 391 L674.1 391" fill="none" stroke="#77B1A8" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="402.15" cy="391" r="15" fill="#496B8E"/>
+<circle cx="674.1" cy="391" r="15" fill="#006E65"/>
+<text x="373.15" y="405" fill="#496B8E" font-family="Arial, Helvetica, sans-serif" font-size="39" font-weight="700" text-anchor="end" letter-spacing="0">34.3%</text>
+<text x="703.1" y="405" fill="#006E65" font-family="Arial, Helvetica, sans-serif" font-size="39" font-weight="700" text-anchor="start" letter-spacing="0">60.2%</text>
+<text x="43" y="481" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="700" text-anchor="start" letter-spacing="0">Unrelated audio</text>
+<path d="M347.55 538 L719.25 538" fill="none" stroke="#77B1A8" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="347.55" cy="538" r="15" fill="#496B8E"/>
+<circle cx="719.25" cy="538" r="15" fill="#006E65"/>
+<text x="318.55" y="552" fill="#496B8E" font-family="Arial, Helvetica, sans-serif" font-size="39" font-weight="700" text-anchor="end" letter-spacing="0">29.1%</text>
+<text x="748.25" y="552" fill="#006E65" font-family="Arial, Helvetica, sans-serif" font-size="39" font-weight="700" text-anchor="start" letter-spacing="0">64.5%</text>
+<text x="43" y="628" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="700" text-anchor="start" letter-spacing="0">Translated speech</text>
+<path d="M474.6 685 L579.6 685" fill="none" stroke="#77B1A8" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="474.6" cy="685" r="15" fill="#496B8E"/>
+<circle cx="579.6" cy="685" r="15" fill="#006E65"/>
+<text x="445.6" y="699" fill="#496B8E" font-family="Arial, Helvetica, sans-serif" font-size="39" font-weight="700" text-anchor="end" letter-spacing="0">41.2%</text>
+<text x="608.6" y="699" fill="#006E65" font-family="Arial, Helvetica, sans-serif" font-size="39" font-weight="700" text-anchor="start" letter-spacing="0">51.2%</text>
+</g>
+</svg>

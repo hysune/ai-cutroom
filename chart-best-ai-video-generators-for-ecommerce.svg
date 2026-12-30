@@ -1,0 +1,82 @@
+<svg id="full" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 790" width="900" height="790" role="img" aria-labelledby="title desc">
+<title id="title">Give the fit test eight seconds</title>
+<desc id="desc">A 24-second bag video splits into a three-second question, four seconds of identification, eight seconds of proof, five seconds of results and four seconds of next steps</desc>
+<style>
+.compact{display:none}
+@media (max-width:640px){svg:not(:target) .wide{display:none}svg:not(:target) .compact{display:inline}}
+</style>
+<g class="wide">
+<rect x="0" y="0" width="900" height="790" fill="#FBFAF6" rx="0"/>
+<rect x="0" y="0" width="900" height="8" fill="#006E65" rx="0"/>
+<text x="42" y="55" fill="#006E65" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" letter-spacing="1.4">STORYBOARD  /  24 SECONDS</text>
+<text x="858" y="55" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="end" letter-spacing="1.4">FIG. 07</text>
+<text x="40" y="119" fill="#142F3D" font-family="Georgia, Times New Roman, serif" font-size="45" font-weight="700" text-anchor="start" letter-spacing="-0.7">Give the fit test eight seconds</text>
+<text x="42" y="165" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="400" text-anchor="start" letter-spacing="0">One unbroken shot shows whether the zipper closes.</text>
+<path d="M42 194 L858 194" fill="none" stroke="#C9D5D2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="54" y="267" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" text-anchor="middle" letter-spacing="0">0s</text>
+<rect x="54" y="286" width="96" height="73" fill="#142F3D" rx="0"/>
+<text x="103.5" y="333" fill="#FBFAF6" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" text-anchor="middle" letter-spacing="0">3s</text>
+<text x="153" y="267" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" text-anchor="middle" letter-spacing="0">3s</text>
+<rect x="153" y="286" width="129" height="73" fill="#496B8E" rx="0"/>
+<text x="219" y="333" fill="#FBFAF6" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" text-anchor="middle" letter-spacing="0">4s</text>
+<text x="285" y="267" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" text-anchor="middle" letter-spacing="0">7s</text>
+<rect x="285" y="286" width="261" height="73" fill="#006E65" rx="0"/>
+<text x="417" y="333" fill="#FBFAF6" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" text-anchor="middle" letter-spacing="0">8s</text>
+<text x="549" y="267" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" text-anchor="middle" letter-spacing="0">15s</text>
+<rect x="549" y="286" width="162" height="73" fill="#B74828" rx="0"/>
+<text x="631.5" y="333" fill="#FBFAF6" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" text-anchor="middle" letter-spacing="0">5s</text>
+<text x="714" y="267" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" text-anchor="middle" letter-spacing="0">20s</text>
+<rect x="714" y="286" width="129" height="73" fill="#73507F" rx="0"/>
+<text x="780" y="333" fill="#FBFAF6" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" text-anchor="middle" letter-spacing="0">4s</text>
+<text x="846" y="267" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" text-anchor="middle" letter-spacing="0">24s</text>
+<rect x="55" y="405" width="22" height="22" fill="#142F3D" rx="0"/>
+<text x="99" y="428" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" text-anchor="start" letter-spacing="0">Ask</text>
+<text x="338" y="428" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="400" text-anchor="start" letter-spacing="0">Will the tablet fit with the case on?</text>
+<rect x="55" y="465" width="22" height="22" fill="#496B8E" rx="0"/>
+<text x="99" y="488" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" text-anchor="start" letter-spacing="0">Identify</text>
+<text x="338" y="488" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="400" text-anchor="start" letter-spacing="0">Show the size label and measurements.</text>
+<rect x="55" y="525" width="22" height="22" fill="#006E65" rx="0"/>
+<text x="99" y="548" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" text-anchor="start" letter-spacing="0">Demonstrate</text>
+<text x="338" y="548" fill="#006E65" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" text-anchor="start" letter-spacing="0">Insert the tablet and close the zipper.</text>
+<rect x="55" y="585" width="22" height="22" fill="#B74828" rx="0"/>
+<text x="99" y="608" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" text-anchor="start" letter-spacing="0">Show the result</text>
+<text x="338" y="608" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="400" text-anchor="start" letter-spacing="0">Hold on the closed bag and dimensions.</text>
+<rect x="55" y="645" width="22" height="22" fill="#73507F" rx="0"/>
+<text x="99" y="668" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" text-anchor="start" letter-spacing="0">Next step</text>
+<text x="338" y="668" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="400" text-anchor="start" letter-spacing="0">Compare measurements before buying.</text>
+<path d="M42 723 L858 723" fill="none" stroke="#C9D5D2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="43" y="763" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="start" letter-spacing="0">Original storyboard for the fictional commuter bag demonstration.</text>
+</g>
+<g class="compact" display="none">
+<rect x="0" y="0" width="900" height="790" fill="#FBFAF6" rx="0"/>
+<rect x="0" y="0" width="900" height="10" fill="#006E65" rx="0"/>
+<text x="38" y="77" fill="#142F3D" font-family="Georgia, Times New Roman, serif" font-size="51" font-weight="700" text-anchor="start" letter-spacing="-1">A 24-second product demo</text>
+<text x="40" y="139" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="37" font-weight="400" text-anchor="start" letter-spacing="0">The fit test gets eight uninterrupted seconds.</text>
+<path d="M40 174 L860 174" fill="none" stroke="#C9D5D2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="42" y="216" width="98" height="89" fill="#142F3D" rx="0"/>
+<text x="91" y="274" fill="#FBFAF6" font-family="Arial, Helvetica, sans-serif" font-size="39" font-weight="700" text-anchor="middle" letter-spacing="0">3s</text>
+<rect x="46" y="358" width="31" height="31" fill="#142F3D" rx="0"/>
+<text x="112" y="389" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="39" font-weight="400" text-anchor="start" letter-spacing="0">0–3s</text>
+<text x="314" y="389" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="700" text-anchor="start" letter-spacing="0">Ask the question</text>
+<rect x="144" y="216" width="132" height="89" fill="#496B8E" rx="0"/>
+<text x="210" y="274" fill="#FBFAF6" font-family="Arial, Helvetica, sans-serif" font-size="39" font-weight="700" text-anchor="middle" letter-spacing="0">4s</text>
+<rect x="46" y="442" width="31" height="31" fill="#496B8E" rx="0"/>
+<text x="112" y="473" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="39" font-weight="400" text-anchor="start" letter-spacing="0">3–7s</text>
+<text x="314" y="473" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="700" text-anchor="start" letter-spacing="0">Identify the bag</text>
+<rect x="280" y="216" width="268" height="89" fill="#006E65" rx="0"/>
+<text x="414" y="274" fill="#FBFAF6" font-family="Arial, Helvetica, sans-serif" font-size="39" font-weight="700" text-anchor="middle" letter-spacing="0">8s</text>
+<rect x="46" y="526" width="31" height="31" fill="#006E65" rx="0"/>
+<text x="112" y="557" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="39" font-weight="400" text-anchor="start" letter-spacing="0">7–15s</text>
+<text x="314" y="557" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="700" text-anchor="start" letter-spacing="0">Show the fit test</text>
+<rect x="552" y="216" width="166" height="89" fill="#B74828" rx="0"/>
+<text x="635" y="274" fill="#FBFAF6" font-family="Arial, Helvetica, sans-serif" font-size="39" font-weight="700" text-anchor="middle" letter-spacing="0">5s</text>
+<rect x="46" y="610" width="31" height="31" fill="#B74828" rx="0"/>
+<text x="112" y="641" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="39" font-weight="400" text-anchor="start" letter-spacing="0">15–20s</text>
+<text x="314" y="641" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="700" text-anchor="start" letter-spacing="0">Reveal the result</text>
+<rect x="722" y="216" width="132" height="89" fill="#73507F" rx="0"/>
+<text x="788" y="274" fill="#FBFAF6" font-family="Arial, Helvetica, sans-serif" font-size="39" font-weight="700" text-anchor="middle" letter-spacing="0">4s</text>
+<rect x="46" y="694" width="31" height="31" fill="#73507F" rx="0"/>
+<text x="112" y="725" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="39" font-weight="400" text-anchor="start" letter-spacing="0">20–24s</text>
+<text x="314" y="725" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="700" text-anchor="start" letter-spacing="0">Guide the purchase</text>
+</g>
+</svg>

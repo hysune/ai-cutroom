@@ -1,0 +1,74 @@
+<svg id="full" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 841" width="900" height="841" role="img" aria-labelledby="title desc">
+<title id="title">Six minutes of translated video</title>
+<desc id="desc">For six translated minutes, HeyGen uses 24, 36 or 60 credits by mode. AI Studios uses 18 without lip sync or 36 with lip sync. Each provider uses its own units.</desc>
+<style>
+.compact{display:none}
+@media (max-width:640px){svg:not(:target) .wide{display:none}svg:not(:target) .compact{display:inline}}
+</style>
+<g class="wide">
+<rect x="0" y="0" width="900" height="841" fill="#FBFAF6" rx="0"/>
+<rect x="0" y="0" width="900" height="8" fill="#006E65" rx="0"/>
+<text x="42" y="55" fill="#006E65" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" letter-spacing="1.4">LOCALIZATION  /  3 LANGUAGES</text>
+<text x="858" y="55" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="end" letter-spacing="1.4">FIG. 10</text>
+<text x="40" y="119" fill="#142F3D" font-family="Georgia, Times New Roman, serif" font-size="45" font-weight="700" text-anchor="start" letter-spacing="-0.7">Six minutes of translated video</text>
+<text x="42" y="165" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="400" text-anchor="start" letter-spacing="0">A two-minute original translated once into each of three languages.</text>
+<path d="M42 194 L858 194" fill="none" stroke="#C9D5D2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="45" y="248" fill="#006E65" font-family="Arial, Helvetica, sans-serif" font-size="31" font-weight="700" text-anchor="start" letter-spacing="0">HeyGen</text>
+<text x="426" y="248" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="end" letter-spacing="1.4">PER MIN</text>
+<text x="851" y="248" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="end" letter-spacing="1.4">TOTAL CREDITS</text>
+<path d="M45 269 L855 269" fill="none" stroke="#C9D5D2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="46" y="323" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" text-anchor="start" letter-spacing="0">Audio only</text>
+<text x="420" y="323" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="400" text-anchor="end" letter-spacing="0">4</text>
+<rect x="471" y="297" width="120" height="32" fill="#006E65" rx="0"/>
+<text x="847" y="323" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" text-anchor="end" letter-spacing="0">24</text>
+<text x="46" y="390" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" text-anchor="start" letter-spacing="0">Speed</text>
+<text x="420" y="390" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="400" text-anchor="end" letter-spacing="0">6</text>
+<rect x="471" y="364" width="180" height="32" fill="#006E65" rx="0"/>
+<text x="847" y="390" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" text-anchor="end" letter-spacing="0">36</text>
+<text x="46" y="457" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" text-anchor="start" letter-spacing="0">Precision</text>
+<text x="420" y="457" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="400" text-anchor="end" letter-spacing="0">10</text>
+<rect x="471" y="431" width="300" height="32" fill="#006E65" rx="0"/>
+<text x="847" y="457" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" text-anchor="end" letter-spacing="0">60</text>
+<text x="45" y="553" fill="#496B8E" font-family="Arial, Helvetica, sans-serif" font-size="31" font-weight="700" text-anchor="start" letter-spacing="0">AI Studios</text>
+<text x="426" y="553" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="end" letter-spacing="1.4">PER MIN</text>
+<text x="851" y="553" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="end" letter-spacing="1.4">TOTAL CREDITS</text>
+<path d="M45 574 L855 574" fill="none" stroke="#C9D5D2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="46" y="628" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" text-anchor="start" letter-spacing="0">Audio only</text>
+<text x="420" y="628" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="400" text-anchor="end" letter-spacing="0">3</text>
+<rect x="471" y="602" width="90" height="32" fill="#496B8E" rx="0"/>
+<text x="847" y="628" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" text-anchor="end" letter-spacing="0">18</text>
+<text x="46" y="695" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" text-anchor="start" letter-spacing="0">With lip sync</text>
+<text x="420" y="695" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="400" text-anchor="end" letter-spacing="0">6</text>
+<rect x="471" y="669" width="180" height="32" fill="#496B8E" rx="0"/>
+<text x="847" y="695" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" text-anchor="end" letter-spacing="0">36</text>
+<path d="M42 774 L858 774" fill="none" stroke="#C9D5D2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="43" y="814" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="start" letter-spacing="0">Web product rates, Dec 2026. Each provider has its own credit unit.</text>
+</g>
+<g class="compact" display="none">
+<rect x="0" y="0" width="900" height="841" fill="#FBFAF6" rx="0"/>
+<rect x="0" y="0" width="900" height="10" fill="#006E65" rx="0"/>
+<text x="38" y="77" fill="#142F3D" font-family="Georgia, Times New Roman, serif" font-size="51" font-weight="700" text-anchor="start" letter-spacing="-1">Six translated minutes</text>
+<text x="40" y="139" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="37" font-weight="400" text-anchor="start" letter-spacing="0">A two-minute clip in three new languages</text>
+<path d="M40 174 L860 174" fill="none" stroke="#C9D5D2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="43" y="242" fill="#006E65" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" text-anchor="start" letter-spacing="0">HeyGen</text>
+<text x="848" y="242" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="37" font-weight="400" text-anchor="end" letter-spacing="0">Credits</text>
+<text x="44" y="315" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="39" font-weight="400" text-anchor="start" letter-spacing="0">Audio only</text>
+<rect x="334" y="284" width="156" height="35" fill="#006E65" rx="0"/>
+<text x="845" y="315" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="700" text-anchor="end" letter-spacing="0">24</text>
+<text x="44" y="385" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="39" font-weight="400" text-anchor="start" letter-spacing="0">Speed</text>
+<rect x="334" y="354" width="234" height="35" fill="#006E65" rx="0"/>
+<text x="845" y="385" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="700" text-anchor="end" letter-spacing="0">36</text>
+<text x="44" y="455" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="39" font-weight="400" text-anchor="start" letter-spacing="0">Precision</text>
+<rect x="334" y="424" width="390" height="35" fill="#006E65" rx="0"/>
+<text x="845" y="455" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="700" text-anchor="end" letter-spacing="0">60</text>
+<text x="43" y="555" fill="#496B8E" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" text-anchor="start" letter-spacing="0">AI Studios</text>
+<text x="848" y="555" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="37" font-weight="400" text-anchor="end" letter-spacing="0">Credits</text>
+<text x="44" y="628" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="39" font-weight="400" text-anchor="start" letter-spacing="0">Audio only</text>
+<rect x="334" y="597" width="117" height="35" fill="#496B8E" rx="0"/>
+<text x="845" y="628" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="700" text-anchor="end" letter-spacing="0">18</text>
+<text x="44" y="698" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="39" font-weight="400" text-anchor="start" letter-spacing="0">With lip sync</text>
+<rect x="334" y="667" width="234" height="35" fill="#496B8E" rx="0"/>
+<text x="845" y="698" fill="#142F3D" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="700" text-anchor="end" letter-spacing="0">36</text>
+<text x="44" y="801" fill="#4A606B" font-family="Arial, Helvetica, sans-serif" font-size="37" font-weight="400" text-anchor="start" letter-spacing="0">Credit values differ between providers.</text>
+</g>
+</svg>
