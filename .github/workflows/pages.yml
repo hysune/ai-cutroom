@@ -1,0 +1,49 @@
+name: AI Cutroom Pages
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    - cron: '27 4 * * *'
+permissions:
+  contents: read
+concurrency:
+  group: cutroom-pages
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.event_name != 'schedule'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+      - name: Build and validate static content
+        run: python3 release.py build
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: dist-pages
+      - name: Deploy GitHub Pages
+        uses: actions/deploy-pages@v4
+        id: deploy
+      - name: Check production and submit changes
+        run: python3 release.py online notify
+      - if: always()
+        run: echo "Release $GITHUB_SHA / ${{ job.status }}" >> "$GITHUB_STEP_SUMMARY"
+  monitor:
+    if: github.event_name == 'schedule'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v6
+      - name: Verify live pages and machine-readable files
+        run: python3 release.py monitor
